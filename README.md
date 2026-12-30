@@ -75,9 +75,7 @@ Date,Product,Salesperson,Revenue
 - A row with a missing or non-numeric Revenue is skipped, and its line
   number is printed.
 
-## What I learned
-
-## What I learned
+## What I learne
 
 - **Splitting code into files:** I separated the program into `loader.py`
   (reading data), `analysis.py` (calculations) and `main.py` (menu and
@@ -99,7 +97,7 @@ Date,Product,Salesperson,Revenue
 - **Git and GitHub:** I created a repository, made commits, and pushed to
   GitHub. I also learned that Git can find a repository in a parent
   folder, so I checked with `git rev-parse --show-toplevel` before
-  committing.
+  committing...
 
 ## Next steps
 
