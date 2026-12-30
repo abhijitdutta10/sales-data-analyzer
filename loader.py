@@ -21,13 +21,17 @@ def load_sales(path) -> List[Dict]:
     cleaned = []
     skipped = 0
     for i, row in enumerate(rows, start=2):  # row 1 is header, so data starts at line 2
-        try:
+         if None in row:
+            print(f"⚠️  Row {i}: too many columns, skipping row")
+            skipped += 1
+            continue
+         try:
             revenue = float(row["Revenue"].strip())
-        except (ValueError, KeyError, AttributeError):
+         except (ValueError, KeyError, AttributeError):
             print(f"⚠️  Row {i}: skipping bad Revenue value: {row.get('Revenue', 'missing')}")
             skipped += 1
             continue
-        cleaned.append({
+         cleaned.append({
             "Date": row.get("Date", "").strip(),
             "Product": row.get("Product", "").strip().title(),
             "Salesperson": row.get("Salesperson", "").strip().title(),
