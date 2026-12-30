@@ -12,6 +12,7 @@ libraries), as the first step towards a Pandas version.
 - Revenue by month
 - Skips rows with a bad Revenue value and reports them
 - Automated tests that check results against known answers
+- Skips rows with extra columns and reports them
 
 ## How to run
 
